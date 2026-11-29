@@ -59,7 +59,6 @@
     "test:coverage": "bun test --coverage",
     "test:coverage:html": "bun test --coverage && bunx @lcov-viewer/cli lcov coverage/lcov.info -o coverage/html",
     "validate:codecov": "cat codecov.yml | curl --data-binary @- https://codecov.io/validate",
-    "validate:renovate": "$(which npx) --yes --package renovate -- renovate-config-validator renovate.json5 --strict",
     "validate:branch": "git-branch-lint",
     "knip": "knip -c knip.config.ts",
     "knip:fix": "knip -c knip.config.ts --fix",
@@ -85,16 +84,16 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.1.3",
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "@commitlint/types": "^19.8.1",
-    "@elsikora/git-branch-lint": "^1.1.2",
-    "@types/bun": "^1.2.19",
+    "@biomejs/biome": "^2.6.8",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/types": "^21.2.3",
+    "@elsikora/git-branch-lint": "^1.2.2",
+    "@types/bun": "^1.4.5",
     "@types/node": "^26.6.6",
-    "@ysk8hori/typescript-graph": "^0.26.4",
+    "@ysk8hori/typescript-graph": "^0.26.5",
     "husky": "^9.1.7",
-    "knip": "^5.62.0",
-    "typescript": "^5.9.2"
+    "knip": "^6.47.0",
+    "typescript": "^6.0.3"
   }
 }
