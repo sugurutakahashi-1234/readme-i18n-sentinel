@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import"],
+  // Same exclusions Biome had: build output, coverage, scratch dirs and local agent settings
+  "ignorePatterns": [
+    "coverage/**",
+    "sandbox/**",
+    "dist/**",
+    "lib/**",
+    "node_modules/**",
+    ".claude/settings.local.json"
+  ],
+  "rules": {
+    // Unused catch bindings are prefixed with `_` on purpose, as Biome allowed
+    "no-unused-vars": [
+      "warn",
+      {
+        "caughtErrorsIgnorePattern": "^_",
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_"
+      }
+    ]
+  },
+  "overrides": [
+    {
+      // Tests use `any` and non-null assertions for fixtures and mocks (same as the former Biome override)
+      "files": [
+        "**/*.test.ts",
+        "**/*.test.tsx",
+        "**/tests/**/*.ts",
+        "**/tests/**/*.tsx",
+        "src/__tests__/**"
+      ],
+      "rules": {
+        "typescript/no-explicit-any": "off",
+        "typescript/no-non-null-assertion": "off"
+      }
+    }
+  ]
+}
