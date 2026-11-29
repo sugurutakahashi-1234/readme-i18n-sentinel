@@ -1,0 +1,31 @@
+// Oxfmt settings chosen to match the output of the former Biome formatter (Biome defaults)
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  // Biome did not reorder package.json keys; keep the hand-written order
+  "sortPackageJson": false,
+  // Markdown and YAML were never formatted by Biome; keep them untouched.
+  // Lockfiles, build output and local agent settings are excluded as well.
+  "ignorePatterns": [
+    "**/*.md",
+    "**/*.yml",
+    "**/*.yaml",
+    "CHANGELOG.md",
+    "codecov.yml",
+    "bun.lock",
+    "dist/**",
+    "lib/**",
+    "coverage/**",
+    "sandbox/**",
+    "node_modules/**",
+    ".claude/settings.local.json",
+  ],
+}
