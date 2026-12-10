@@ -1,5 +1,8 @@
 # readme-i18n-sentinel
 
+> [!WARNING]
+> **本儲存庫已停止維護並封存。** 已發布的版本仍可依現狀繼續使用，後續不再計畫更新、修復錯誤或接受新的 Pull Request。
+
 [![npm version](https://img.shields.io/npm/v/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![npm downloads](https://img.shields.io/npm/dm/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![install size](https://packagephobia.com/badge?p=readme-i18n-sentinel)](https://packagephobia.com/result?p=readme-i18n-sentinel)

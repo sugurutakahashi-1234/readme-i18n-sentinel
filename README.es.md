@@ -1,5 +1,8 @@
 # readme-i18n-sentinel
 
+> [!WARNING]
+> **Este repositorio ya no se mantiene y ha sido archivado.** Las versiones ya publicadas siguen disponibles tal cual, y no se prevén nuevas actualizaciones, correcciones ni pull requests.
+
 [![npm version](https://img.shields.io/npm/v/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![npm downloads](https://img.shields.io/npm/dm/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![install size](https://packagephobia.com/badge?p=readme-i18n-sentinel)](https://packagephobia.com/result?p=readme-i18n-sentinel)
