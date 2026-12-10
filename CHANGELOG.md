@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.0.1](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/compare/v2.0.0...v2.0.1) (2026-12-10)
+
+
+### 📚 Documentation
+
+* **readme:** add end-of-maintenance archive notice ([44baf40](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/commit/44baf40ff4510c9e17dc4b2cf5c8488eb82122dc))
+* **readme:** add end-of-maintenance archive notice ([c95764b](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/commit/c95764b8cc155120dd12dc15651b01d6225ff520))
+
+
+### 📦 Build System
+
+* **deps:** npm の依存を 4 件上げる（oxfmt 0.80 を含む） ([#41](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/issues/41)) ([c1af8ea](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/commit/c1af8ea79332057002580b205d4d1fe4f1200ecd))
+* 検査と整形を Biome から oxlint と oxfmt に替える ([#40](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/issues/40)) ([21da173](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/commit/21da173ce0e17d1fbb3e1cbce999a1d925ad963a))
+
+
+### 🔧 Maintenance
+
+* 依存を上げ、Renovate と依存図の生成をやめる ([#38](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/issues/38)) ([afce4ef](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/commit/afce4efdb95c6aa5bd8aab2c8e8d6a6f180142b4))
+
 ## [2.0.0](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel/compare/v1.1.1...v2.0.0) (2026-11-19)
 
 
