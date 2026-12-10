@@ -1,5 +1,8 @@
 # readme-i18n-sentinel
 
+> [!WARNING]
+> **このリポジトリはメンテナンスを終了し、アーカイブされました。** 公開済みのバージョンは現状のまま利用できますが、今後の更新・バグ修正・PR の受付は予定していません。
+
 [![npm version](https://img.shields.io/npm/v/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![npm downloads](https://img.shields.io/npm/dm/readme-i18n-sentinel.svg)](https://www.npmjs.com/package/readme-i18n-sentinel)
 [![install size](https://packagephobia.com/badge?p=readme-i18n-sentinel)](https://packagephobia.com/result?p=readme-i18n-sentinel)
